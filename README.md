@@ -17,7 +17,7 @@ This is My self <code>Python Leaning  Repositorie</code> .
 9.Et Cetera <br>
 </code> <br> 
 
-### Learning-Githube : 
+### Learning-Github : 
 <code>Command.txt</code>
 
 <!-- https://cs50.harvard.edu/python/?utm_source=chatgpt.com -->
