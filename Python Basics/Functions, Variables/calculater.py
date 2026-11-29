@@ -6,11 +6,7 @@ print(round(z , ndigits=5))
 
 
 
-
-# obtained_marks = 453
-# total_marks = 500
-
-# percentage = (obtained_marks / total_marks) * 100
+# entage = (obtained_marks / total_marks) * 100
 
 # # # print("Percentage:", round(percentage, ))
 
