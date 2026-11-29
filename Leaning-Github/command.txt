@@ -1,0 +1,9 @@
+git config --global --list 
+git config --global user.email "youremail.com" 
+git config --global user.name "yourname" 
+git init 
+git status 
+git add "filename" | git add . >> automatic add all init file 
+git commit -m "discripton" 
+
+git push origin branchName | git push origin main >> main Default Branch 
