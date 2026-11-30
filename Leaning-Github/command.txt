@@ -7,3 +7,21 @@ git add "filename" | git add . >> automatic add all init file
 git commit -m "discripton" 
 
 git push origin branchName | git push origin main >> main Default Branch 
+
+
+# 1. Latest changes lao
+git pull
+
+# 2. Code edit karo (VS Code)
+
+# 3. Changes check karo
+git status
+
+# 4. Stage changes
+git add .
+
+# 5. Commit
+git commit -m "Your update message"
+
+# 6. Push
+git push
