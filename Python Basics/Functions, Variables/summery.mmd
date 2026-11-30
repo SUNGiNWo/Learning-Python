@@ -1,0 +1,50 @@
+%% # function  
+%% def function() -> None :   
+%%     return None 
+
+%% #  Key Word 
+%% # 1. def 
+%% # 2.return 
+%% # 3.round 
+%% # 4.print 
+%% #       argrement -> sep , end  
+%% # 5.input 
+%% # 6.int , float , str  
+%% # str Method -> title, captlaize ,strip , split , Upper , lower 
+%% #   
+
+
+flowchart TD
+Q(""Python)
+%% Hello 
+A("Print('Hello Word')") 
+B("Perameter") 
+C("End")
+D("sep") 
+E("Flush")  
+F("File")
+%% END   
+A`("Round")
+B`("return")
+%% INPUT 
+C`("Input")
+A``("Return Value")
+%% END 
+D`("Formating")
+A```(" f'{var:,} or {var:.2f}'")
+Q -->A
+%% Print
+A--> B  
+B--> C
+B -->D 
+B -->E   
+B -->F   
+%% END
+Q --> A`
+Q --> B`
+Q --> C`
+%% INPUT
+C` --> A``
+%% FORmATING
+Q --> D` 
+D` --> A``` 

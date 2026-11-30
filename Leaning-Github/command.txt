@@ -8,6 +8,8 @@ git commit -m "discripton"
 
 git push origin branchName | git push origin main >> main Default Branch 
 
+>> git remote add origin URL 
+>> git clone url 
 
 # 1. Latest changes lao
 git pull
