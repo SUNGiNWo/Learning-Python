@@ -1,0 +1,6 @@
+Cookie-Editor : 
+    Discription : This is a Cookie-Editor. Its Chrome Live Cookies Edit , import , export and Use Another cookies . 
+    Work : "Cookies Auth Test" , "Share cookies Other" , "Analyis Cookies" etc. 
+    Extension Link : "https://chromewebstore.google.com/detail/hlkenndednhfkekhgcdicdfddnkalmdm?utm_source=item-share-cb" 
+
+
