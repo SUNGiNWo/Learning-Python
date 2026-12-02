@@ -10,6 +10,8 @@ git push origin branchName | git push origin main >> main Default Branch
 
 >> git remote add origin URL 
 >> git clone url 
+>> git remote -v 
+>> git remote remove origin 
 
 # 1. Latest changes lao
 git pull
@@ -27,3 +29,4 @@ git commit -m "Your update message"
 
 # 6. Push
 git push
+
