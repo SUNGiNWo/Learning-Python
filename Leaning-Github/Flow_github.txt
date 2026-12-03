@@ -1,0 +1,53 @@
+---------------------------(Basic Idea && Flow )---------------------------------
+- Initialize & Remote Repository                                                |
+>> git init                                                                     |
+- Connected remote repositories check karta hai .                               |    
+>> git remote -v                                                                |
+- GitHub repository connect karta hai.                                          |
+>> git remote add origin <REPO-URL>                                             | 
+- Files ka current status check karta hai.                                      |
+>> git status                                                                   |
+- Specific file ya folder staging mein add karta hai.                           | 
+>> git add (. | PATH )                                                          |
+- Staged changes ka snapshot create karta hai.                                  |
+>> git commit -m "Discription"                                                  |
+- Specific branch ke changes lata hai.                                          |    
+>> git pull origin (main | BranchName) --> default : branch main                |                                                              |
+- Specific branch push karta hai.                                               |
+>> git push origin main                                                         |                                          |
+GitHub remote connection remove karta hai.                                      |
+>> git remote remove origin                                                     |     
+---------------------------------------------------------------------------------
+
+
+----------------------------(Some Important Command)------------------------------
+- Branches Check .                                                               | 
+>> git branch                                                                    |
+- Existing GitHub repository download.                                           |
+>> git clone <Repo-Url>                                                          |
+- Remote changes ki information lana .                                           |
+>> git fetch origin                                                              |
+- Commit history check                                                           |
+>> git log --oneline                                                             |
+- Restore old File ya Commit .                                                   |
+>> git restore --source=Commit_hash -- (.|FileName)                              |
+- kisi Specific Commit pi Jump karni ki liya .                                   |
+>> git reset --hard Commit_hash  | git reset --hard HEAD~1 (1 step back)         |
+----------------------------------------------------------------------------------
+
+
+----------------------------(Github Branching Concept)----------------------------
+- All local branches check karna                                                 | 
+>> git branch                                                                    |
+- New Branch create .                                                            |
+>> git branch  <new-branch-Name>                                                |
+- New Branch Create and switch .                                     |
+>> git Branch -c <branch-Name> 
+- Only Switch BRanch 
+>> git switch <brach-Name>                                                        |
+- code ko apni brach pi push karna                                               |
+>> git push -u origin <branch-Name>                                              |
+- current Branch Check karni ki liya 
+>> git branch --show-current 
+- Branch delete karna 
+>> git branch -d <branch-Name> 
