@@ -1,9 +1,6 @@
 # Hi👋, Everyone :
 I am Deploma Student in 'IT' Branch.<br> 
 
-<<<<<<< HEAD
-## Repo Info : 
-
 ## Repositorie Info : 
 This is My self <code>Python Leaning  Repositorie</code> . 
 ## Leaning Flow :
@@ -20,17 +17,10 @@ This is My self <code>Python Leaning  Repositorie</code> .
 9.Et Cetera <br>
 </code> <br> 
 
-### Learning-Githube : 
-<code>Command.txt</code>
-
-<!-- https://cs50.harvard.edu/python/?utm_source=chatgpt.com -->
-
-
 ### Learning-Github : 
 <code>Command.txt</code>
 <!-- learning python using this website.-->
 <!-- https://cs50.harvard.edu/python/?utm_source=chatgpt.com -->
-
 
 ## Contact : 
 Any one help me Connect.<br><br>
