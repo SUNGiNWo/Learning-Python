@@ -31,7 +31,7 @@ GitHub remote connection remove karta hai.                                      
 >> git log --oneline                                                             |
 - Restore old File ya Commit .                                                   |
 >> git restore --source=Commit_hash -- (.|FileName)                              |
-- kisi Specific Commit pi Jump karni ki liya .                                   |
+- kisi Specific Commit pi Jump karni ki liye .                                   |
 >> git reset --hard Commit_hash  | git reset --hard HEAD~1 (1 step back)         |
 ----------------------------------------------------------------------------------
 
@@ -39,16 +39,30 @@ GitHub remote connection remove karta hai.                                      
 ----------------------------(Github Branching Concept)----------------------------
 - All local branches check karna                                                 | 
 >> git branch                                                                    |
-- New Branch create .                                                            |
->> git branch  <new-branch-Name>                                                |
-- New Branch Create and switch .                                     |
->> git Branch -c <branch-Name> 
-- Only Switch BRanch 
->> git switch <brach-Name>                                                        |
+- New Branch create karni ki liye .                                              |
+>> git branch  <new-branch-Name>                                                 |
+- New Branch Create and Direct switch .                                          |
+>> git switch -c <branch-Name>                                                   |
+- Only Switch Branch                                                             |
+>> git switch <brach-Name>                                                       |
 - code ko apni brach pi push karna                                               |
->> git push -u origin <branch-Name>                                              |
-- current Branch Check karni ki liya 
->> git branch --show-current                                
-- Branch delete karna 
->> git branch -d <branch-Name> 
----------------------------------------------------------------------------------------
+>> git push origin <branch-Name>                                                 |
+- current Branch Check karni ki liye.                                            |
+>> git branch --show-current                                                     | 
+- branch merge karni ki liye.                                                    |
+    -----------------(Important)----------------                                 |
+    | 1. - Switch main brach                   |                                 |
+    | >> git switch main 
+    | 2. - Then merge Branch                   |                                 |
+    | >> git merge <branch-Name>
+    | 3. - Never Delete Branch Without merge.  |                                 |
+    | >> git push origin main 
+    --------------------------------------------                                 |
+>> git merge <brach-Name>                                                        |
+- Branch delete karna                                                            |
+>> git branch -d <branch-Name>                                                   |
+----------------------------------------------------------------------------------
+
+
+
+
