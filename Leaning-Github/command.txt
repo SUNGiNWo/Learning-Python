@@ -12,6 +12,9 @@ git push origin branchName | git push origin main >> main Default Branch
 >> git clone url 
 >> git remote -v 
 >> git remote remove origin 
+>> git log --oneline 
+>> git restore --source=68ef987 -- README.md 
+>> git reset --hard 68ef987 
 
 # 1. Latest changes lao
 git pull
