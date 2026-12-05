@@ -25,5 +25,3 @@ This is My self <code>Python Leaning  Repositorie</code> .
 ## Contact : 
 Any one help me Connect.<br><br>
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/itz_me_pikachu_88_)
-
-
