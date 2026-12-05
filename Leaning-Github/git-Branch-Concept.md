@@ -72,3 +72,9 @@ git log --oneline <branch-name>
 git push -u origin <branch-name>
 ```
 `-u` upstream tracking set karta hai. Uske baad us branch par simple `git push` aur `git pull` use kar sakte ho.
+
+### 13. Rename Branch Git par branch ko Rename  
+```bash 
+git branch -m <branch-name> <new-name> 
+``` 
+`-u` Brnach ko rename aur new name rakhni ki kaam Aata hai.  

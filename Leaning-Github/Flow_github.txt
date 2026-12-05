@@ -24,6 +24,8 @@ GitHub remote connection remove karta hai.                                      
 - Branches Check .                                                               | 
 >> git branch                                                                    |
 - Existing GitHub repository download.                                           |
+- Branch Rename                                                                  |
+>> git branch -m <branch-Name> <New-Name>                                        |
 >> git clone <Repo-Url>                                                          |
 - Remote changes ki information lana .                                           |
 >> git fetch origin                                                              |
@@ -36,32 +38,32 @@ GitHub remote connection remove karta hai.                                      
 ----------------------------------------------------------------------------------
 
 
-----------------------------(Github Branching Concept)----------------------------
-- All local branches check karna                                                 | 
->> git branch                                                                    |
-- New Branch create karni ki liye .                                              |
->> git branch  <new-branch-Name>                                                 |
-- New Branch Create and Direct switch .                                          |
->> git switch -c <branch-Name>                                                   |
-- Only Switch Branch                                                             |
->> git switch <brach-Name>                                                       |
-- code ko apni brach pi push karna                                               |
->> git push origin <branch-Name>                                                 |
-- current Branch Check karni ki liye.                                            |
->> git branch --show-current                                                     | 
-- branch merge karni ki liye.                                                    |
-    -----------------(Important)----------------                                 |
-    | 1. - Switch main brach                   |                                 |
-    | >> git switch main 
-    | 2. - Then merge Branch                   |                                 |
-    | >> git merge <branch-Name>
-    | 3. - Never Delete Branch Without merge.  |                                 |
-    | >> git push origin main 
-    --------------------------------------------                                 |
->> git merge <brach-Name>                                                        |
-- Branch delete karna                                                            |
->> git branch -d <branch-Name>                                                   |
-----------------------------------------------------------------------------------
+|---------------------------(Github Branching Concept)-----------------------------|
+| - All local branches check karna                                                 | 
+| >> git branch                                                                    |
+| - New Branch create karni ki liye .                                              |
+| >> git branch  <new-branch-Name>                                                 |
+| - New Branch Create and Direct switch .                                          |
+| >> git switch -c <branch-Name>                                                   |
+| - Only Switch Branch                                                             |
+| >> git switch <brach-Name>                                                       |
+| - code ko apni brach pi push karna                                               |
+| >> git push origin <branch-Name>                                                 |
+| - current Branch Check karni ki liye.                                            |
+| >> git branch --show-current                                                     | 
+| - branch merge karni ki liye.                                                    |
+|     -----------------(Important)----------------                                 |
+|     | 1. - Switch main brach                   |                                 |
+|     | >> git switch main                                                         | 
+|     | 2. - Then merge Branch                   |                                 |
+|     | >> git merge <branch-Name>                                                 |
+|     | 3. - Never Delete Branch Without merge.  |                                 |
+|     | >> git push origin main                                                    |
+|     --------------------------------------------                                 |
+| >> git merge <brach-Name>                                                        |
+| - Branch delete karna                                                            |
+| >> git branch -d <branch-Name>                                                   |
+|----------------------------------------------------------------------------------|
 
 
 
