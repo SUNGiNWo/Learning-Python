@@ -13,12 +13,11 @@ git push origin branchName | git push origin main >> main Default Branch
 >> git remote -v 
 >> git remote remove origin 
 >> git log --oneline 
-<<<<<<< HEAD
 >> git restore --source=68ef987 -- README.md 
 >> git reset --hard 68ef987 
-=======
 >> git restore --source=68ef987 -- README.md
->>>>>>> de17c7929a45e28818dd838a3b1593820fcb589f
+>> git branch -m <branchName> <newName> 
+>> git push --set-upstream origin <branch-Name>
 
 # 1. Latest changes lao
 git pull
