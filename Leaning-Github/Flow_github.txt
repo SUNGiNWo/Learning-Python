@@ -64,7 +64,22 @@ GitHub remote connection remove karta hai.                                      
 | - Branch delete karna                                                            |
 | >> git branch -d <branch-Name>                                                   |
 |----------------------------------------------------------------------------------|
+// Complite Branching  
+- [x] Branch create, check aur switch
+- [x] Branch ko GitHub par push karna
+- [x] Branch merge karna
+- [x] Branch delete karna
+- [x] Upstream tracking
+- [x] Commit history check karna
 
-
+// InComplite Complite
+ 
+[ ] GitHub Pull Request (PR)
+[ ] Merge Conflict resolve karna
+[ ] Fast-forward vs Three-way Merge
+[ ] Branch rename karna
+[ ] Remote branches aur git fetch
+[ ] git rebase (advanced)
+[ ] git cherry-pick (advanced)
 
 

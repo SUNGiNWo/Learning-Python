@@ -17,6 +17,7 @@ git push origin branchName | git push origin main >> main Default Branch
 >> git reset --hard 68ef987 
 >> git restore --source=68ef987 -- README.md
 >> git branch -m <branchName> <newName> 
+>> git push --set-upstream origin <branch-Name>
 
 # 1. Latest changes lao
 git pull
