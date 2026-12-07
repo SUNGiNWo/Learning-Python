@@ -78,3 +78,8 @@ git push -u origin <branch-name>
 git branch -m <branch-name> <new-name> 
 ``` 
 `-u` Brnach ko rename aur new name rakhni ki kaam Aata hai.  
+### 14. Branch Local to github push 
+```bash
+git push --set-upstream origin <branch-Name>
+```
+`-u` github pi new branch push karni ki liya. 
